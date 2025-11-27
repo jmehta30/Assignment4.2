@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang='en' class='wide wow-animation'>
+<head>
+    <title>
+        Write Library
+    </title>
+
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/write-data.css">
+    <link rel="stylesheet" type="text/css" href="css/menu.css">
+
+    <script src="js/write-data.js" defer></script>
+
+</head>
+
+    <body>
+        <header class="header">
+            <section class="relative text-center">
+              <div class="container">
+                <div class="text-center">
+                  <h1 class='title'><span class='text-bold'>Kevin's Library</span></h1>
+                </div>
+              </div>
+            </section>
+        </header>
+
+        <div id="menu-items" class="menu-items text-center">
+            <div class = 'router-link-container'>
+                <a class='router-link' href='library.html'>HOME</a>
+            </div>
+            <div class = 'router-link-container'>
+                <a class='router-link' href='write-data.html'>ENTER DATA</a>
+            </div>
+            <div class = 'router-link-container'>
+                <a class='router-link' href='view-data.html'>VIEW DATA</a>
+            </div>
+            <div class = 'router-link-container'>
+                <a class='router-link' href=''>BROWSE DATA</a>
+            </div>
+        </div>
+
+          <!-- Page Content-->
+          <main class="page-content">
+            <section id="libraryConfig_section" class="section section-inset-1 ">
+                <div class="container libraryForm">
+                    <div class="row">
+                        <form id="config_form">
+                            <div class="form-group">
+                                <label class='form_med' for="bookTitle">Book Title:</label>
+                                <input type="text" id="bookTitle" name="bookTitle" class="form-control form_md form_input" size='60'>
+                            </div>
+                            <div class="form-group">
+                                <label class='form_med' for="author">Author:</label>
+                                <input type="text" id="author" name="author" class="form-control form_md form_input" size='60'>
+                            </div>
+                            <div class="form-group">
+                                <label class='form_med' for="publisher">Publisher:</label>
+                                <input type="text" id="publisher" name="publisher" class="form-control form_md form_input" size='60'>
+                            </div>
+                            <div class="form-group">
+                                <label class='form_med' for="yearPublished">Year Published:</label>
+                                <input type="text" id="yearPublished" name="yearPublished" class="form-control form_sm form_input" size='10'>
+                            </div>
+                            <div class="form-group">
+                                <label class='form_med' for="isbn">ISBN:</label>
+                                <input type="text" id="isbn" name="isbn" class="form-control form_md form_input" size='60'>
+                            </div>
+                        </form>
+                        <div class="config-buttons">
+                            <div id="save_button" class=" form_button">
+                                <button id="data-submit" type="button" class="btn  edit_btn">Submit</button>
+                            </div>
+                            <div id="clear_button" class=" form_button">
+                                <button id="data-clear" type="reset" class="btn  edit_btn">Clear</button>
+                            </div>
+                        </div>
+                </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

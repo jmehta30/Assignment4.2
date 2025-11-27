@@ -1,0 +1,18 @@
+[
+    {
+        "ID": "lib1762992114309",
+        "bookTitle": "Programming Language",
+        "author": "Dennis M. Ritchie",
+        "publisher": "Addison-Wesley",
+        "yearPublished": "1988",
+        "isbn": "0131103628"
+    },
+    {
+        "ID": "lib1763167412307",
+        "bookTitle": "Software Program",
+        "author": "William",
+        "publisher": "Newton",
+        "yearPublished": "2015",
+        "isbn": "1651651651"
+    }
+]

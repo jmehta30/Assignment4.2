@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Browse Library</title>
+
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/view-data.css">
+    <link rel="stylesheet" type="text/css" href="css/menu.css">
+
+    <script src="js/view-data.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <section class="relative text-center">
+            <div class="container">
+                <div class="text-center">
+                    <h1 class="title"><span class="text-bold">Kevin's Library</span></h1>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <div id="menu-items" class="menu-items text-center">
+        <div class="router-link-container">
+            <a class="router-link" href="library.html">HOME</a>
+        </div>
+        <div class="router-link-container">
+            <a class="router-link" href="write-data.html">ENTER DATA</a>
+        </div>
+        <div class="router-link-container">
+            <a class="router-link" href="view-data.html">VIEW DATA</a>
+        </div>
+        <div class="router-link-container">
+            <a class="router-link" href="">BROWSE DATA</a>
+        </div>
+    </div>
+
+    <!-- Page Content -->
+    <main class="page-content">
+        <!-- Table for library data -->
+        <div class="col-xs-11">
+            <table id="libraryTableContainer" class="tablesorter">
+                <colgroup>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr class="table-headerRow">
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Publisher</th>
+                        <th>Year Published</th>
+                        <th>ISBN</th>
+                        <th>Action</th> <!-- Delete button column -->
+                    </tr>
+                </thead>
+                <tbody id="libraryTable">
+                    <!-- Rows will be inserted dynamically by view-data.js -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

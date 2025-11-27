@@ -1,0 +1,74 @@
+for service.js
+
+app.get("/get-records", function(req, res) {
+
+ if(fs.existsSync(database_file)) {
+ 	fs.readFile(database_file, "utf8", function(err, data) {
+	if(err) {
+		res.json({msg: err});
+}
+})
+ } else {
+	libraryData = JSON.parse(data);
+
+	res,json({msg: "SUCCESS", fredData:libraryData});
+	}
+});
+
+}else {
+libraryData = JSON.parse(data);
+
+	res,json({msg: "SUCCESS", fredData:libraryData});
+	}
+});
+}
+
+module.exports = services;
+
+
+
+*****VIEWDATA.JS
+// Fetch library data from server when page loads
+fetch("/get-books")
+    .then(response => response.json())
+    .then(libraryData => {
+        createLibraryTable(libraryData);
+    })
+    .catch(error => console.error("Error fetching library data:", error));
+
+  <script src='/client/js/config.js'></script>
+  <script src='/client/js/view-data.js' async></script>
+
+
+
+
+/ client/js/view-data.js
+const libraryURL = "http://localhost:3000";
+
+retrieveData();
+
+function retrieveData() {
+    //get the data from database
+    fetch(libraryURL + "/getRecords", {
+        method: "GET"
+    })
+
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Network response was not ok: " + response.statusText);
+            }
+            return response.json();
+        })
+
+        .then(data => {
+            if (data.msg === "SUCCESS") {
+                createLibraryTable(data.fredData);
+            }
+        })
+
+        .catch(err => {
+            alert("Error: " + err);
+        })
+
+}
+

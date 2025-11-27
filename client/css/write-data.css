@@ -1,0 +1,223 @@
+body {
+    background-image: url("../images/bookshelf3.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.header {
+    background-color: #b72025;
+    padding: 20px;
+}
+
+.title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #FFFFFF;
+}
+
+.libraryForm {
+    background-color: white;
+}
+
+.form-group > label {
+    padding-top: 5px;
+}
+
+.form_input{
+    font-size: 16px;
+}
+
+.page-content {
+    width: 100%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+#libraryConfig_section .container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 33em;
+    width: 40%;
+}
+
+/* Form */
+.form-control {
+    color: #333333;
+    font-weight: bold;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    height: 35px;
+    margin-bottom: 20px;
+    padding-left: 4px;
+}
+
+.form-control:focus {
+    border-color: #333333;
+}
+
+.form-control::-moz-placeholder {
+    color: #333333;
+    opacity: 1;
+}
+
+.form-control:-ms-input-placeholder {
+    color: #333333;
+}
+
+.form-control::-webkit-input-placeholder {
+    color: #333333;
+}
+
+.form-control::-ms-expand {
+    border: 0;
+    background-color: transparent;
+}
+
+.form_med {
+    float: left;
+    clear: left;
+    width: 30%;
+    margin-left: 2%;
+    margin-right: 2%;
+    text-align: right;
+}
+
+.form_md {
+    float: left;
+    clear: right;
+    width: 40%;
+}
+
+.form_sm {
+    float: left;
+    clear: right;
+    width: 20%;
+}
+
+/* buttons */
+.config-buttons {
+    width: 100%;
+    float: left;
+    padding-left: 18em;
+}
+
+.form_button {
+    float: left;
+    padding-right: 25px;
+    clear:none;
+}
+
+.container .paytable-buttons,
+.container .bonustable-buttons {
+    clear: left;
+    margin-top: 10%;
+    margin-left: 0px;
+    padding-left: 0px;
+}
+
+.btn-sm{
+    background-color: #333333;
+    color: #FFF;
+}
+
+.edit_btn {
+  display: inline-block;
+  margin: 0px;
+  text-align: center;
+  vertical-align: middle;
+  touch-action: manipulation;
+  cursor: pointer;
+  background-color: #333333;
+  color: #FFF;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+  padding: 15px 10px;
+  font-size: 13px;
+  line-height: .5;
+  border-radius: 10px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  margin-right: 20px;
+}
+
+
+.reportsContainer {
+    width: 100%;
+}
+
+@media screen and (max-width: 1365px) {
+    .page-content {
+        width: 100%;
+    }
+    
+    .container {
+        width: 100%;        
+    }
+    
+    .form-control {
+        width: 100%;
+    }
+    
+    .form_med {
+        width: 100%;
+        text-align: left;
+    }
+
+    .form_md, .form_sm {
+        width: 100%;
+    }
+    
+    .container .config-buttons {
+        width: 100%;
+    }
+    
+    .form_input{
+        font-size: 12px;
+    }
+    
+    .edit_btn{
+        padding: 10px 8px;
+        font-size: 11px;        
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .page-content {
+        width: 100%;
+    }
+    
+    .container {
+        width: 100%;        
+    }
+    
+    .col-xs-11{
+        width: 100%;        
+    }
+    
+    .form-control {
+        width: 100%;
+    }
+    
+    .form_med {
+        width: 100%;
+        text-align: left;
+    }
+
+    .form_md, form_sm {
+        width: 100%;
+    }
+    
+    .container .config-buttons {
+        width: 100%;
+    }
+    
+    .form_input{
+        font-size: 12px;
+    }
+    
+    .edit_btn{
+        padding: 10px 8px;
+        font-size: 11px;        
+    }
+}
